@@ -1,9 +1,9 @@
 /**
- * Stages core as `@southwind-ai/blobatar` in `.southwind/`, ready for `npm publish`.
+ * Stages core as `@kegenaar/blobatar` in `.southwind/`, ready for `npm publish`.
  *
  * The package keeps the name `blobatar` in this repo so the workspace, the adapters and merges from upstream keep
  * working. Only the published copy is renamed: the unscoped name on npm belongs to the upstream maintainer.
- * A consumer installs it under the original name with an alias, `"blobatar": "npm:@southwind-ai/blobatar@<version>"`,
+ * A consumer installs it under the original name with an alias, `"blobatar": "npm:@kegenaar/blobatar@<version>"`,
  * so imports and the `blobatar: 2.x` peer range of `@blobatar/react` stay as they are.
  *
  * Run `bun run build` first: this copies `dist` as it is on disk.
@@ -12,7 +12,7 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const NAME = "@southwind-ai/blobatar";
+const NAME = "@kegenaar/blobatar";
 const REPO = "https://github.com/kegenaar/blobatar";
 const UPSTREAM = "https://github.com/Alain00/blobatar";
 
