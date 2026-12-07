@@ -412,7 +412,7 @@ export const SEASONS: readonly Season[] = [halloween, christmas];
  */
 const WINDOWS: [Season, number, number][] = [
   [halloween, 1024, 1101],
-  [christmas, 1210, 1226],
+  [christmas, 1208, 1226],
 ];
 
 /**

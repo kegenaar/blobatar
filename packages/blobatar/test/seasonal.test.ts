@@ -38,6 +38,7 @@ describe("the calendar", () => {
     expect(seasonNow(new Date(2026, 10, 1))).toBe(halloween);
     expect(seasonNow(new Date(2026, 9, 23))).toBeUndefined();
     expect(seasonNow(new Date(2026, 10, 2))).toBeUndefined();
+    expect(seasonNow(new Date(2026, 11, 8))).toBe(christmas);
     expect(seasonNow(new Date(2026, 11, 10))).toBe(christmas);
     expect(seasonNow(new Date(2026, 11, 25))).toBe(christmas);
     expect(seasonNow(new Date(2026, 11, 26))).toBe(christmas);

@@ -569,7 +569,7 @@ season, and `undefined` is no costume at all.
 | Season      | Window         | Costume                                     |
 | ----------- | -------------- | ------------------------------------------- |
 | `halloween` | 24 Oct – 1 Nov | a pumpkin or a ghost, one per name          |
-| `christmas` | 10 – 26 Dec    | a Santa hat, and a beard for half the names |
+| `christmas` | 8 – 26 Dec     | a Santa hat, and a beard for half the names |
 
 `seasonNow(date = new Date())` is the only function here that reads a date,
 and you call it, so a server can pin one per request and a test can pin one at
