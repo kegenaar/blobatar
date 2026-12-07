@@ -53,3 +53,6 @@ apps/site/*.html
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+
+# staged copy for the scoped publish (scripts/pack-southwind.mjs)
+.southwind

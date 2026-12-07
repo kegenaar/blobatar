@@ -32,6 +32,7 @@
     "changeset": "node ./node_modules/.bin/changeset",
     "changeset:status": "node ./node_modules/.bin/changeset status",
     "//version-packages": "The `sync-version.ts` half is not optional. `changeset version` does not know about the `VERSION` constant in core's `src/index.ts`, which cannot simply be deleted — see its comment. Chained here rather than written in a release checklist, because the failure it prevents shows up only after the version commit already exists.",
+    "pack:southwind": "turbo run build --filter=blobatar && node scripts/pack-southwind.mjs",
     "version-packages": "node ./node_modules/.bin/changeset version && bun scripts/sync-version.ts"
   },
   "devDependencies": {
