@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.9.1
+
+### Patch Changes
+
+- f269ea7: Christmas starts on 8 December instead of 10. `seasonNow()` returns `christmas` from 8 to 26 December; nothing else moves.
+
 ## 2.9.0
 
 ### Minor Changes
